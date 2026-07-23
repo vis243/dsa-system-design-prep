@@ -7,6 +7,7 @@ Usage:
 
 It combines these (if present) into one document:
     days/dayNN/README.md
+    days/dayNN/solutions/SOLUTIONS.md
     days/dayNN/system-design/notes.md
     days/dayNN/summary.md
     (+ a list of your dsa/*.java solution files)
@@ -47,6 +48,7 @@ def collect_markdown(day_dir: Path, day_num: int) -> str:
     parts = []
     order = [
         ("Plan", day_dir / "README.md"),
+        ("Solutions & Approaches", day_dir / "solutions" / "SOLUTIONS.md"),
         ("System Design Notes", day_dir / "system-design" / "notes.md"),
         ("Daily Summary", day_dir / "summary.md"),
     ]

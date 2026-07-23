@@ -12,12 +12,14 @@ A structured, day-by-day plan to crack **product-based company** interviews.
 ```
 1. Open this folder in VS Code.
 2. Type to your assistant:  day 5      (whatever day you're on)
-   → You get: 4 DSA problems + 1 System Design topic + a 3-hour schedule.
-3. Solve problems inside  days/dayNN/dsa/*.java
-4. Take System Design notes in  days/dayNN/system-design/notes.md
-5. Fill in  days/dayNN/summary.md  (what you learned).
-6. Generate today's PDF:   python scripts/generate_pdf.py 5
-7. Commit & push to GitHub (keeps your green streak alive).
+   → You get: 4 DSA problems + 1 System Design topic + a 3-hour schedule,
+     PLUS a full SOLUTIONS.md (brute + optimal + code) and SD notes with diagrams.
+3. Attempt the 4 problems yourself in  days/dayNN/dsa/*.java
+4. Check  days/dayNN/solutions/SOLUTIONS.md  for the best approach + interview tips.
+5. Read + write SD notes in  days/dayNN/system-design/notes.md
+6. Mark done in  days/dayNN/summary.md , tick  PROGRESS.md , add tough ones to REVISION.md.
+7. Generate today's PDF:   python scripts/generate_pdf.py 5
+8. Commit & push to GitHub (keeps your green streak alive).
 ```
 
 That's it. Repeat daily. Advance one day at a time.
@@ -30,14 +32,16 @@ That's it. Repeat daily. Advance one day at a time.
 dsa-prep/
 ├── README.md                  ← you are here (the hub)
 ├── PROGRESS.md                ← 90-day checklist — tick as you go
+├── REVISION.md                ← spaced-repetition tracker for tough problems
 ├── curriculum/
 │   ├── 00-master-plan.md      ← full 90-day plan (topics per day)
 │   └── curriculum.json        ← machine-readable plan (drives the scripts)
 ├── days/
 │   └── dayNN/
 │       ├── README.md          ← that day's plan + schedule
-│       ├── dsa/               ← your Java solutions
-│       ├── system-design/     ← your SD notes
+│       ├── dsa/               ← your Java solutions (stubs w/ hints + tests)
+│       ├── solutions/         ← SOLUTIONS.md: brute+optimal+code+interview tips
+│       ├── system-design/     ← SD notes w/ diagrams + how to present
 │       └── summary.md         ← end-of-day recap (goes into the PDF)
 ├── resources/
 │   ├── dsa-sheets.md          ← Striver, Love Babbar, NeetCode, LC150 links
@@ -98,15 +102,20 @@ python scripts/generate_pdf.py 1     # makes pdfs/Day01_Summary.pdf
 ### One-time setup
 1. Create a new **empty** repo on GitHub named e.g. `dsa-system-design-prep`
    (do **not** let GitHub add a README — this project already has one).
-2. In this folder, run:
+2. ⚠️ **Make commits count on your profile:** GitHub only greens your contribution
+   graph if the commit email is a **verified email on your GitHub account**. Your
+   current git email is a work email, so set your personal one for this repo:
+   ```powershell
+   git config user.email "your-personal-email@example.com"
+   git config user.name "vis243"
+   ```
+   (Tip: use your GitHub *noreply* email from GitHub → Settings → Emails if you
+   prefer to keep your real email private.)
+3. The repo is already initialised & committed locally on `main`, with the remote
+   set to your GitHub. Just push:
 
 ```powershell
 cd c:\Users\Vishnu.Bharadwaj\dsa-prep
-git init
-git add .
-git commit -m "Day 0: set up 90-day DSA + System Design prep"
-git branch -M main
-git remote add origin https://github.com/<your-username>/dsa-system-design-prep.git
 git push -u origin main
 ```
 

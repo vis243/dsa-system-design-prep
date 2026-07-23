@@ -64,6 +64,36 @@ databases). Master this simple model now, and everything later is an extension o
 ### 🎥 Optional 10-min watch
 - ByteByteGo / Gaurav Sen "What happens when you type a URL" — search on YouTube.
 
+### 🗺️ The bigger picture (where we're heading)
+A real production web app grows from "one client, one server" into this. You'll learn
+each box over the next 90 days — but it's all still client → server → data:
+
+```
+                       ┌─────────────┐
+     Clients  ───────▶ │ Load        │ ───▶ [ App Server 1 ]
+  (web / mobile)       │ Balancer    │ ───▶ [ App Server 2 ]  ──▶ [ Cache ]
+                       └─────────────┘ ───▶ [ App Server 3 ]  ──▶ [ Database ]
+                                                                   │
+                                                                   ▼
+                                                            [ Replicas / Backup ]
+```
+
+### 🎤 How to present this in an interview
+If asked "walk me through what happens when a user opens your website," say it in
+this order (interviewers love structure):
+
+1. **Client** issues a request (browser/app).
+2. **DNS** resolves the domain to a server IP.
+3. Request hits a **load balancer**, which forwards it to one of many app servers.
+4. The **app server** runs business logic; it checks a **cache** first, and falls
+   back to the **database** on a cache miss.
+5. A **response** travels back to the client, which renders it.
+6. Mention one **trade-off**: "We add a cache to cut latency and DB load, at the cost
+   of possible stale data — which we manage with a TTL."
+
+> 🧠 **Golden rule for interviews:** always speak in the order *requirements → high-level
+> flow → components → trade-offs*. Structure beats memorized facts.
+
 ---
 
 ## ✍️ Your Notes (write in your own words)

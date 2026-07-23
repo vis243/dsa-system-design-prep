@@ -126,10 +126,45 @@ Write notes in `system-design/notes.md`. Use the HLD/LLD framework in
 
 ## ✅ Done when
 - [ ] All 4 problems solved & tested (or watched, then re-coded from memory)
+- [ ] Read `solutions/SOLUTIONS.md` (brute + optimal) after your own attempt
 - [ ] System design notes written in your own words
-- [ ] `summary.md` filled in
+- [ ] `summary.md` filled in + marked done
 - [ ] PDF generated (`python scripts/generate_pdf.py {day}`) & pushed to GitHub
 """
+
+
+def build_solutions(entry: dict) -> str:
+    day = entry["day"]
+    problems = entry.get("problems", [])
+    header = (
+        f"# 🧠 Day {day} — Solutions & Approaches\n\n"
+        "> Study doc + revision sheet. For each problem: brute force -> optimal ->\n"
+        "> full Java code -> complexity -> how to explain it in an interview.\n"
+        "> **Attempt each problem yourself first** (in `dsa/`), THEN read this.\n\n"
+    )
+    if not problems:
+        return header + (
+            "_Full worked solutions are added when you start this day. Type "
+            f"`day {day}` to your assistant to fill them in._\n"
+        )
+    blocks = []
+    for i, p in enumerate(problems, 1):
+        blocks.append(
+            f"## {i}. {p['name']} ({p['difficulty']})\n"
+            f"🔗 {p['link']}  ·  _{p['source']}_\n\n"
+            "**Problem (in one line):** TODO\n\n"
+            "### 🐌 Brute force\n- Idea: TODO\n- Time: O(?) · Space: O(?)\n\n"
+            "### ⚡ Optimal\n- Idea / pattern: TODO\n- Time: O(?) · Space: O(?)\n\n"
+            "```java\n// TODO: full runnable optimal solution\n```\n\n"
+            "### 🎤 How to explain in the interview\n"
+            "1. Restate + clarify constraints.\n"
+            "2. Brute force + its complexity.\n"
+            "3. Key insight that unlocks the optimal.\n"
+            "4. Walk the optimal on a small example.\n"
+            "5. Final complexity + edge cases.\n\n"
+            "### 🔑 Pattern to remember\nTODO\n"
+        )
+    return header + "\n---\n\n".join(blocks)
 
 
 def build_notes(entry: dict) -> str:
@@ -219,6 +254,7 @@ def main() -> None:
 
     results = []
     results.append(write(day_dir / "README.md", build_readme(entry), args.force))
+    results.append(write(day_dir / "solutions" / "SOLUTIONS.md", build_solutions(entry), args.force))
 
     problems = entry.get("problems", [])
     if problems:

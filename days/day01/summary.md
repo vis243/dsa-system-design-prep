@@ -3,6 +3,16 @@
 **Topics:** Arrays Basics + Complexity · What is System Design? Client-Server
 **Time spent:** ___ hours
 
+## ✅ Status — mark done as you go
+- [ ] Solved all 4 DSA problems (or watched + re-coded from memory)
+- [ ] Read `solutions/SOLUTIONS.md` to lock in the optimal approaches
+- [ ] Wrote system design notes in my own words
+- [ ] Can explain "what happens when you type a URL" out loud
+- [ ] Generated the PDF (`python scripts/generate_pdf.py 1`)
+- [ ] Ticked **Day 01** in `PROGRESS.md`
+- [ ] Added any tough problems to `REVISION.md`
+- [ ] Committed & pushed to GitHub ✅
+
 ## 🧮 DSA — Problems solved
 | # | Problem | Difficulty | Solved solo? | Time complexity | Space |
 |---|---------|-----------|--------------|-----------------|-------|
