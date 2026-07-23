@@ -13,6 +13,9 @@ venv/
 # Generated HTML fallbacks (keep PDFs, ignore temp html)
 pdfs/*.html
 
+# Excel temp lock files
+~$*.xlsx
+
 # OS / editor
 .DS_Store
 Thumbs.db

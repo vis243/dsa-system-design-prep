@@ -24,6 +24,15 @@ use the rest when a topic is unclear.
 - **ByteByteGo:** https://www.youtube.com/@ByteByteGo
 - **System Design Interview:** https://www.youtube.com/@SystemDesignInterview
 - **Concept && Coding (Shrayansh) — LLD in Java:** https://www.youtube.com/@ConceptandCoding
+- **codeKarle:** https://www.youtube.com/@codeKarle
+- **Tech Dummies (Narendra L):** https://www.youtube.com/@TechDummiesNarendraL
+
+## 🌐 More free resources (explore when curious)
+- **roadmap.sh — System Design roadmap:** https://roadmap.sh/system-design
+- **The System Design Primer (GitHub):** https://github.com/donnemartin/system-design-primer
+- **Awesome Scalability (huge curated list):** https://github.com/binhnguyennus/awesome-scalability
+- **High Scalability (real architecture write-ups):** http://highscalability.com/
+- 📊 The full clickable list also lives in `tracker/DSA-SystemDesign-Tracker.xlsx` → **Resources** tab.
 
 ## 🧩 Low-Level Design (LLD) / OOP
 - **Awesome Low Level Design (GitHub):**

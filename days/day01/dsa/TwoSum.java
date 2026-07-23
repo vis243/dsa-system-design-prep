@@ -24,9 +24,16 @@ import java.util.*;
 public class TwoSum {
 
     public int[] twoSum(int[] nums, int target) {
-        // TODO: implement the optimal HashMap approach.
-        // Map value -> index. For each i, look for (target - nums[i]) in the map.
-        return new int[] { -1, -1 };
+        // Optimal: one pass with a HashMap of value -> index.
+        Map<Integer, Integer> seen = new HashMap<>();
+        for (int i = 0; i < nums.length; i++) {
+            int need = target - nums[i];          // the partner we're looking for
+            if (seen.containsKey(need)) {          // have we already seen it?
+                return new int[] { seen.get(need), i };
+            }
+            seen.put(nums[i], i);                  // remember this number's index
+        }
+        return new int[] { -1, -1 };               // (problem guarantees a solution)
     }
 
     public static void main(String[] args) {

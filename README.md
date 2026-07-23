@@ -51,7 +51,9 @@ dsa-prep/
 ├── scripts/
 │   ├── new_day.py             ← scaffolds a new day's folder
 │   ├── generate_pdf.py        ← makes a PDF of a day's learning
+│   ├── generate_tracker.py    ← builds the Excel progress tracker
 │   └── requirements.txt
+├── tracker/                   ← DSA-SystemDesign-Tracker.xlsx (360 problems + 90 SD)
 └── pdfs/                      ← generated PDFs land here
 ```
 
@@ -176,6 +178,8 @@ as a quick "where am I?" dashboard.
 | Make a PDF of a day | `python scripts/generate_pdf.py 7` |
 | See the full plan | open [curriculum/00-master-plan.md](curriculum/00-master-plan.md) |
 | See my progress | open [PROGRESS.md](PROGRESS.md) |
+| Track all 360 problems | open `tracker/DSA-SystemDesign-Tracker.xlsx` |
+| Rebuild the tracker (⚠️ wipes progress) | `python scripts/generate_tracker.py --force` |
 | Save & publish today | `git add . && git commit -m "Day 07 ..." && git push` |
 
 Now go type **`day 1`** and let's begin. 💪
