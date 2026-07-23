@@ -1,0 +1,24 @@
+# Java
+*.class
+target/
+out/
+bin/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated HTML fallbacks (keep PDFs, ignore temp html)
+pdfs/*.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+# Keep the pdfs folder but ignore nothing else there
+!pdfs/.gitkeep

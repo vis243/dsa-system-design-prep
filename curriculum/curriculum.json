@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "title": "DSA + System Design 90-Day Prep",
+    "language": "Java",
+    "level": "Beginner",
+    "totalDays": 90,
+    "dailyHours": 3,
+    "sheets": ["Striver A2Z/SDE", "Love Babbar 450", "NeetCode 150", "LeetCode 150"]
+  },
+  "days": [
+    {
+      "day": 1,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Arrays Basics + Time/Space Complexity",
+      "sdTopic": "What is System Design? Client-Server model",
+      "sdFocus": "Understand the request lifecycle: browser to DNS to server to response. Learn core vocab (client, server, latency).",
+      "problems": [
+        { "name": "Two Sum", "difficulty": "Easy", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/two-sum/", "className": "TwoSum" },
+        { "name": "Contains Duplicate", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/contains-duplicate/", "className": "ContainsDuplicate" },
+        { "name": "Best Time to Buy and Sell Stock", "difficulty": "Easy", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/", "className": "BestTimeToBuyAndSellStock" },
+        { "name": "Move Zeroes", "difficulty": "Easy", "source": "Love Babbar", "link": "https://leetcode.com/problems/move-zeroes/", "className": "MoveZeroes" }
+      ]
+    },
+    {
+      "day": 2,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Arrays Traversal & Manipulation",
+      "sdTopic": "Latency vs Throughput",
+      "sdFocus": "Latency = delay per request; throughput = requests/sec. Learn how they trade off.",
+      "problems": [
+        { "name": "Remove Duplicates from Sorted Array", "difficulty": "Easy", "source": "LC150", "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/", "className": "RemoveDuplicatesFromSortedArray" },
+        { "name": "Rotate Array", "difficulty": "Medium", "source": "LC150", "link": "https://leetcode.com/problems/rotate-array/", "className": "RotateArray" },
+        { "name": "Plus One", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/plus-one/", "className": "PlusOne" },
+        { "name": "Maximum Subarray", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/maximum-subarray/", "className": "MaximumSubarray" }
+      ]
+    },
+    {
+      "day": 3,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Basic Math (digits, GCD, primes, sieve)",
+      "sdTopic": "Scalability: Vertical vs Horizontal",
+      "sdFocus": "Scale up (bigger machine) vs scale out (more machines). Pros/cons of each.",
+      "problems": [
+        { "name": "Palindrome Number", "difficulty": "Easy", "source": "Striver", "link": "https://leetcode.com/problems/palindrome-number/", "className": "PalindromeNumber" },
+        { "name": "Reverse Integer", "difficulty": "Medium", "source": "Striver", "link": "https://leetcode.com/problems/reverse-integer/", "className": "ReverseInteger" },
+        { "name": "Count Primes", "difficulty": "Medium", "source": "Love Babbar", "link": "https://leetcode.com/problems/count-primes/", "className": "CountPrimes" },
+        { "name": "Power of Two", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/power-of-two/", "className": "PowerOfTwo" }
+      ]
+    },
+    {
+      "day": 4,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Recursion Basics (factorial, power, sum)",
+      "sdTopic": "HTTP/HTTPS & REST Basics",
+      "sdFocus": "HTTP methods (GET/POST/PUT/DELETE), status codes, HTTPS/TLS at a high level.",
+      "problems": [
+        { "name": "Fibonacci Number", "difficulty": "Easy", "source": "Striver", "link": "https://leetcode.com/problems/fibonacci-number/", "className": "FibonacciNumber" },
+        { "name": "Pow(x, n)", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/powx-n/", "className": "PowXN" },
+        { "name": "Reverse String", "difficulty": "Easy", "source": "Striver", "link": "https://leetcode.com/problems/reverse-string/", "className": "ReverseString" },
+        { "name": "Number of Steps to Reduce a Number to Zero", "difficulty": "Easy", "source": "LeetCode", "link": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/", "className": "NumberOfStepsToReduceToZero" }
+      ]
+    },
+    {
+      "day": 5,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Recursion + Backtracking Intro (subsets)",
+      "sdTopic": "DNS & How It Works",
+      "sdFocus": "How DNS resolves a domain to an IP; recursive vs authoritative, TTL, caching.",
+      "problems": [
+        { "name": "Subsets", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/subsets/", "className": "Subsets" },
+        { "name": "Combination Sum", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/combination-sum/", "className": "CombinationSum" },
+        { "name": "Generate Parentheses", "difficulty": "Medium", "source": "NeetCode", "link": "https://leetcode.com/problems/generate-parentheses/", "className": "GenerateParentheses" },
+        { "name": "Permutations", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/permutations/", "className": "Permutations" }
+      ]
+    },
+    {
+      "day": 6,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Hashing (HashMap/HashSet, frequency)",
+      "sdTopic": "Load Balancing",
+      "sdFocus": "Why load balancers exist; L4 vs L7; algorithms (round-robin, least-connections).",
+      "problems": [
+        { "name": "Valid Anagram", "difficulty": "Easy", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/valid-anagram/", "className": "ValidAnagram" },
+        { "name": "Group Anagrams", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/group-anagrams/", "className": "GroupAnagrams" },
+        { "name": "Top K Frequent Elements", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/top-k-frequent-elements/", "className": "TopKFrequentElements" },
+        { "name": "Intersection of Two Arrays", "difficulty": "Easy", "source": "Love Babbar", "link": "https://leetcode.com/problems/intersection-of-two-arrays/", "className": "IntersectionOfTwoArrays" }
+      ]
+    },
+    {
+      "day": 7,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Sorting I (bubble/selection/insertion)",
+      "sdTopic": "Proxies (Forward vs Reverse)",
+      "sdFocus": "Forward proxy (client-side) vs reverse proxy (server-side); what each protects.",
+      "problems": [
+        { "name": "Sort Colors", "difficulty": "Medium", "source": "NeetCode / Striver", "link": "https://leetcode.com/problems/sort-colors/", "className": "SortColors" },
+        { "name": "Sort an Array", "difficulty": "Medium", "source": "Striver", "link": "https://leetcode.com/problems/sort-an-array/", "className": "SortAnArray" },
+        { "name": "Merge Sorted Array", "difficulty": "Easy", "source": "LC150", "link": "https://leetcode.com/problems/merge-sorted-array/", "className": "MergeSortedArray" },
+        { "name": "Kth Largest Element in an Array", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/", "className": "KthLargestElement" }
+      ]
+    },
+    {
+      "day": 8,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Sorting II (merge sort, count inversions)",
+      "sdTopic": "Stateless vs Stateful; Sessions",
+      "sdFocus": "Why stateless services scale better; where session state should live.",
+      "problems": [
+        { "name": "Sort an Array (implement Merge Sort)", "difficulty": "Medium", "source": "Striver", "link": "https://leetcode.com/problems/sort-an-array/", "className": "MergeSort" },
+        { "name": "Count Inversions", "difficulty": "Medium", "source": "Striver / GfG", "link": "https://www.geeksforgeeks.org/counting-inversions/", "className": "CountInversions" },
+        { "name": "Majority Element", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/majority-element/", "className": "MajorityElement" },
+        { "name": "Merge Intervals", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/merge-intervals/", "className": "MergeIntervals" }
+      ]
+    },
+    {
+      "day": 9,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Sorting III (quick sort) + revision",
+      "sdTopic": "Networking (TCP/UDP, IP, Ports)",
+      "sdFocus": "TCP (reliable) vs UDP (fast); IP addresses, ports, the basics of a connection.",
+      "problems": [
+        { "name": "Kth Largest Element (Quickselect)", "difficulty": "Medium", "source": "NeetCode", "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/", "className": "QuickSelect" },
+        { "name": "Sort List", "difficulty": "Medium", "source": "Striver", "link": "https://leetcode.com/problems/sort-list/", "className": "SortList" },
+        { "name": "Largest Number", "difficulty": "Medium", "source": "Love Babbar", "link": "https://leetcode.com/problems/largest-number/", "className": "LargestNumber" },
+        { "name": "Relative Sort Array", "difficulty": "Easy", "source": "LeetCode", "link": "https://leetcode.com/problems/relative-sort-array/", "className": "RelativeSortArray" }
+      ]
+    },
+    {
+      "day": 10,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Strings Basics (palindrome, reverse)",
+      "sdTopic": "API Design Basics",
+      "sdFocus": "REST resources & verbs, idempotency of methods, versioning, status codes.",
+      "problems": [
+        { "name": "Valid Palindrome", "difficulty": "Easy", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/valid-palindrome/", "className": "ValidPalindrome" },
+        { "name": "Longest Common Prefix", "difficulty": "Easy", "source": "LC150", "link": "https://leetcode.com/problems/longest-common-prefix/", "className": "LongestCommonPrefix" },
+        { "name": "Reverse Words in a String", "difficulty": "Medium", "source": "LC150", "link": "https://leetcode.com/problems/reverse-words-in-a-string/", "className": "ReverseWordsInAString" },
+        { "name": "Find the Index of the First Occurrence in a String", "difficulty": "Easy", "source": "LC150", "link": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/", "className": "StrStr" }
+      ]
+    },
+    {
+      "day": 11,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "2D Arrays / Matrix (rotate, spiral)",
+      "sdTopic": "N-Tier Architecture",
+      "sdFocus": "Presentation/App/Data layers; separation of concerns; why we layer systems.",
+      "problems": [
+        { "name": "Rotate Image", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/rotate-image/", "className": "RotateImage" },
+        { "name": "Spiral Matrix", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/spiral-matrix/", "className": "SpiralMatrix" },
+        { "name": "Set Matrix Zeroes", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/set-matrix-zeroes/", "className": "SetMatrixZeroes" },
+        { "name": "Transpose Matrix", "difficulty": "Easy", "source": "Striver", "link": "https://leetcode.com/problems/transpose-matrix/", "className": "TransposeMatrix" }
+      ]
+    },
+    {
+      "day": 12,
+      "phase": "Phase 1 — Foundations",
+      "dsaTopic": "Week 1 Revision + Mixed",
+      "sdTopic": "Fundamentals Revision",
+      "sdFocus": "Consolidate: draw a simple scalable web app (client, LB, app servers, DB).",
+      "problems": [
+        { "name": "Pascal's Triangle", "difficulty": "Easy", "source": "Striver", "link": "https://leetcode.com/problems/pascals-triangle/", "className": "PascalsTriangle" },
+        { "name": "Single Number", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/single-number/", "className": "SingleNumber" },
+        { "name": "Missing Number", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/missing-number/", "className": "MissingNumber" },
+        { "name": "Find All Numbers Disappeared in an Array", "difficulty": "Easy", "source": "Love Babbar", "link": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/", "className": "FindAllNumbersDisappeared" }
+      ]
+    },
+    {
+      "day": 13,
+      "phase": "Phase 2 — Arrays & Searching",
+      "dsaTopic": "Arrays Easy (Striver set)",
+      "sdTopic": "SQL vs NoSQL",
+      "sdFocus": "Relational (tables, joins, ACID) vs NoSQL (KV, document, wide-column, graph).",
+      "problems": [
+        { "name": "Two Sum II - Input Array Is Sorted", "difficulty": "Medium", "source": "LC150", "link": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/", "className": "TwoSumII" },
+        { "name": "Remove Element", "difficulty": "Easy", "source": "LC150", "link": "https://leetcode.com/problems/remove-element/", "className": "RemoveElement" },
+        { "name": "Max Consecutive Ones", "difficulty": "Easy", "source": "Striver", "link": "https://leetcode.com/problems/max-consecutive-ones/", "className": "MaxConsecutiveOnes" },
+        { "name": "Squares of a Sorted Array", "difficulty": "Easy", "source": "NeetCode", "link": "https://leetcode.com/problems/squares-of-a-sorted-array/", "className": "SquaresOfSortedArray" }
+      ]
+    },
+    {
+      "day": 14,
+      "phase": "Phase 2 — Arrays & Searching",
+      "dsaTopic": "Arrays Medium (Kadane, product)",
+      "sdTopic": "Database Indexing",
+      "sdFocus": "How indexes (B-trees) turn O(n) scans into O(log n) lookups; index trade-offs.",
+      "problems": [
+        { "name": "Maximum Subarray (Kadane)", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/maximum-subarray/", "className": "MaximumSubarrayKadane" },
+        { "name": "Best Time to Buy and Sell Stock II", "difficulty": "Medium", "source": "LC150", "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/", "className": "BestTimeToBuyAndSellStockII" },
+        { "name": "Product of Array Except Self", "difficulty": "Medium", "source": "NeetCode / LC150", "link": "https://leetcode.com/problems/product-of-array-except-self/", "className": "ProductOfArrayExceptSelf" },
+        { "name": "Maximum Product Subarray", "difficulty": "Medium", "source": "NeetCode", "link": "https://leetcode.com/problems/maximum-product-subarray/", "className": "MaximumProductSubarray" }
+      ]
+    },
+    { "day": 15, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Two Pointers", "sdTopic": "Normalization vs Denormalization", "sdFocus": "Normalize to remove redundancy; denormalize for read speed; when to pick which.", "problems": [] },
+    { "day": 16, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Sliding Window I (fixed)", "sdTopic": "Replication (Master-Slave)", "sdFocus": "Copy data to replicas for availability & read scaling; replication lag.", "problems": [] },
+    { "day": 17, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Sliding Window II (variable)", "sdTopic": "Sharding / Partitioning", "sdFocus": "Split data across nodes; sharding keys, hotspots, resharding challenges.", "problems": [] },
+    { "day": 18, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Prefix Sum", "sdTopic": "CAP Theorem", "sdFocus": "In a partition, choose Consistency or Availability. Real-world implications.", "problems": [] },
+    { "day": 19, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Binary Search I (on array)", "sdTopic": "ACID vs BASE", "sdFocus": "ACID (RDBMS guarantees) vs BASE (eventually-consistent NoSQL).", "problems": [] },
+    { "day": 20, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Binary Search II (on answer)", "sdTopic": "Caching Intro", "sdFocus": "What caching is, cache hit/miss, where caches sit (client, CDN, server, DB).", "problems": [] },
+    { "day": 21, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Binary Search III (rotated, 2D)", "sdTopic": "Cache Strategies & Eviction", "sdFocus": "Write-through vs write-back; eviction policies (LRU, LFU, TTL).", "problems": [] },
+    { "day": 22, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Strings Medium", "sdTopic": "Redis / Memcached", "sdFocus": "Redis (in-memory data structures) vs Memcached; common use cases.", "problems": [] },
+    { "day": 23, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Mixed Practice", "sdTopic": "Consistency Patterns", "sdFocus": "Strong vs eventual consistency; read-your-writes; quorum reads/writes.", "problems": [] },
+    { "day": 24, "phase": "Phase 2 — Arrays & Searching", "dsaTopic": "Week Revision + Mini-Mock", "sdTopic": "Databases Revision", "sdFocus": "Consolidate the data layer; sketch DB choice for a sample app.", "problems": [] },
+    { "day": 25, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Linked List Basics", "sdTopic": "Message Queues (Kafka/RabbitMQ)", "sdFocus": "Decouple producers/consumers with queues; async processing; Kafka vs RabbitMQ.", "problems": [] },
+    { "day": 26, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Linked List Medium (reverse, cycle)", "sdTopic": "Pub/Sub", "sdFocus": "Publish/subscribe: fan-out to many consumers; topics; use cases.", "problems": [] },
+    { "day": 27, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Linked List Hard (merge, sort)", "sdTopic": "CDN", "sdFocus": "CDNs cache static content near users; edge servers; cache invalidation.", "problems": [] },
+    { "day": 28, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Doubly Linked List", "sdTopic": "Rate Limiting", "sdFocus": "Protect services from overload; token bucket & leaky bucket algorithms.", "problems": [] },
+    { "day": 29, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Stacks Basics", "sdTopic": "Consistent Hashing", "sdFocus": "Distribute keys across nodes with minimal reshuffling on add/remove.", "problems": [] },
+    { "day": 30, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Monotonic Stack (next greater)", "sdTopic": "Bloom Filters", "sdFocus": "Probabilistic membership check; false positives, no false negatives; use cases.", "problems": [] },
+    { "day": 31, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Queue + Deque", "sdTopic": "Idempotency", "sdFocus": "Safe retries: making an operation produce the same result if repeated.", "problems": [] },
+    { "day": 32, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Stack/Queue Problems", "sdTopic": "WebSockets & Real-Time", "sdFocus": "Persistent bidirectional connections for real-time (chat, live updates).", "problems": [] },
+    { "day": 33, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Design Problems (LRU/LFU intro)", "sdTopic": "Search (Inverted Index/Elasticsearch)", "sdFocus": "Full-text search via inverted index; why not use SQL LIKE; Elasticsearch.", "problems": [] },
+    { "day": 34, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Revision", "sdTopic": "Object Storage (S3)", "sdFocus": "Store large files/objects (images, videos) in blob storage like S3.", "problems": [] },
+    { "day": 35, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Mixed Practice", "sdTopic": "Monitoring & Observability", "sdFocus": "Metrics, logs, traces; alerting; the three pillars of observability.", "problems": [] },
+    { "day": 36, "phase": "Phase 3 — Linked List, Stack & Queue", "dsaTopic": "Week Revision + Mock", "sdTopic": "Building Blocks Revision", "sdFocus": "Consolidate building blocks; pick the right block for a requirement.", "problems": [] },
+    { "day": 37, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Recursion Deep", "sdTopic": "Design URL Shortener (TinyURL)", "sdFocus": "First full design: shorten URLs, key generation, redirects, scale reads.", "problems": [] },
+    { "day": 38, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Backtracking I (subsets)", "sdTopic": "Design Rate Limiter", "sdFocus": "Design a rate limiter as a shared service; algorithms & storage choice.", "problems": [] },
+    { "day": 39, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Backtracking II (permutations)", "sdTopic": "Design Key-Value Store", "sdFocus": "Design a distributed KV store; partitioning, replication, consistency.", "problems": [] },
+    { "day": 40, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Backtracking III (combinations/Sudoku)", "sdTopic": "Design Pastebin", "sdFocus": "Design Pastebin; store & serve text blobs, expiry, unique keys.", "problems": [] },
+    { "day": 41, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Binary Trees + Traversals", "sdTopic": "Design Web Crawler", "sdFocus": "Design a web crawler; BFS of the web, politeness, dedup, scale.", "problems": [] },
+    { "day": 42, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Tree Traversals (iterative BFS/DFS)", "sdTopic": "Design Notification System", "sdFocus": "Design notifications (push/SMS/email); fan-out, queues, retries.", "problems": [] },
+    { "day": 43, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Tree Problems I (height, diameter)", "sdTopic": "Design Unique ID Generator", "sdFocus": "Generate unique IDs at scale (Snowflake); time + machine + sequence.", "problems": [] },
+    { "day": 44, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Tree Problems II (views, LCA)", "sdTopic": "Design News Feed", "sdFocus": "Design a social news feed; fan-out on write vs read; ranking.", "problems": [] },
+    { "day": 45, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "BST Basics", "sdTopic": "Design Chat System (WhatsApp)", "sdFocus": "Design chat (WhatsApp); delivery, online status, message storage.", "problems": [] },
+    { "day": 46, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "BST Problems", "sdTopic": "Design Typeahead/Autocomplete", "sdFocus": "Design autocomplete; tries, top-k suggestions, caching prefixes.", "problems": [] },
+    { "day": 47, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Heaps / Priority Queue I", "sdTopic": "Design YouTube/Netflix", "sdFocus": "Design video streaming; storage, encoding, CDN, adaptive bitrate.", "problems": [] },
+    { "day": 48, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Heaps II", "sdTopic": "Design Google Drive/Dropbox", "sdFocus": "Design file storage/sync (Drive); chunking, metadata, conflict handling.", "problems": [] },
+    { "day": 49, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Tries", "sdTopic": "Design API Rate Limiter (Deep)", "sdFocus": "Rate limiter deep dive; distributed counters, Redis, sliding window.", "problems": [] },
+    { "day": 50, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Revision", "sdTopic": "Designs Revision", "sdFocus": "Revise designs; identify the reusable patterns across them.", "problems": [] },
+    { "day": 51, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Mixed Practice", "sdTopic": "Mixed Design Practice", "sdFocus": "Practice a fresh design end-to-end under time pressure.", "problems": [] },
+    { "day": 52, "phase": "Phase 4 — Trees, Backtracking & Heaps", "dsaTopic": "Week Revision + Mock", "sdTopic": "Designs Revision II", "sdFocus": "Revise designs II; compare storage/consistency choices.", "problems": [] },
+    { "day": 53, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Graph Representation + BFS", "sdTopic": "Design Twitter", "sdFocus": "Design Twitter; tweets, timelines, follows, fan-out strategies.", "problems": [] },
+    { "day": 54, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Graph DFS", "sdTopic": "Design Instagram", "sdFocus": "Design Instagram; media storage, feed, likes/comments at scale.", "problems": [] },
+    { "day": 55, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Connected Components / Cycle Detection", "sdTopic": "Design Uber/Lyft", "sdFocus": "Design Uber; matching riders/drivers, geo-indexing, real-time location.", "problems": [] },
+    { "day": 56, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Topological Sort", "sdTopic": "Design BookMyShow", "sdFocus": "Design BookMyShow; seat locking, concurrency, avoiding double-booking.", "problems": [] },
+    { "day": 57, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Shortest Path (BFS / Dijkstra)", "sdTopic": "Design Payment System", "sdFocus": "Design a payment system; idempotency, consistency, ledgers, retries.", "problems": [] },
+    { "day": 58, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Dijkstra + Bellman-Ford", "sdTopic": "Design E-commerce (Amazon)", "sdFocus": "Design Amazon; catalog, cart, orders, inventory, search.", "problems": [] },
+    { "day": 59, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "MST (Prim / Kruskal) + DSU", "sdTopic": "Design Food Delivery (Swiggy)", "sdFocus": "Design Swiggy/Zomato; discovery, order flow, delivery tracking.", "problems": [] },
+    { "day": 60, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Grid/Graph Problems", "sdTopic": "Design Distributed Cache", "sdFocus": "Design a distributed cache; sharding, replication, eviction, consistency.", "problems": [] },
+    { "day": 61, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Greedy I", "sdTopic": "Design Search Engine", "sdFocus": "Design a search engine; crawling, indexing, ranking, query serving.", "problems": [] },
+    { "day": 62, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Greedy II", "sdTopic": "Design Leaderboard", "sdFocus": "Design a leaderboard; sorted sets (Redis), real-time ranking at scale.", "problems": [] },
+    { "day": 63, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Intervals", "sdTopic": "Design Distributed Message Queue", "sdFocus": "Design a distributed message queue; durability, ordering, delivery guarantees.", "problems": [] },
+    { "day": 64, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Revision", "sdTopic": "Design Google Maps", "sdFocus": "Design Google Maps; geo data, routing, ETA, tiles.", "problems": [] },
+    { "day": 65, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Mixed Practice", "sdTopic": "Design Stock Exchange", "sdFocus": "Design a stock exchange; order matching, low latency, consistency.", "problems": [] },
+    { "day": 66, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Graph Hard", "sdTopic": "Design Hotel Reservation", "sdFocus": "Design hotel reservation; availability, booking, overbooking control.", "problems": [] },
+    { "day": 67, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Greedy Hard", "sdTopic": "Design Distributed Job Scheduler", "sdFocus": "Design a distributed job scheduler; cron at scale, retries, dedup.", "problems": [] },
+    { "day": 68, "phase": "Phase 5 — Graphs & Greedy", "dsaTopic": "Week Revision + Mock", "sdTopic": "Designs Revision III", "sdFocus": "Revise designs III; build a mental checklist for any HLD.", "problems": [] },
+    { "day": 69, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP Intro (1D: Fibonacci, climb stairs, house robber)", "sdTopic": "OOP + SOLID Principles", "sdFocus": "OOP pillars + SOLID; why they make code maintainable & testable.", "problems": [] },
+    { "day": 70, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP on Subsequences (0/1 Knapsack)", "sdTopic": "Patterns: Creational", "sdFocus": "Creational patterns: Factory, Singleton, Builder — when/why.", "problems": [] },
+    { "day": 71, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "Knapsack Variants (subset sum, partition)", "sdTopic": "Patterns: Structural", "sdFocus": "Structural patterns: Adapter, Decorator, Facade — when/why.", "problems": [] },
+    { "day": 72, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP on Strings (LCS)", "sdTopic": "Patterns: Behavioral", "sdFocus": "Behavioral patterns: Observer, Strategy, State — when/why.", "problems": [] },
+    { "day": 73, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP on Strings II (Edit Distance)", "sdTopic": "LLD: Parking Lot", "sdFocus": "LLD Parking Lot; classes, relationships, extensibility.", "problems": [] },
+    { "day": 74, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP on Stocks", "sdTopic": "LLD: Elevator System", "sdFocus": "LLD Elevator; state machine, scheduling, multiple cars.", "problems": [] },
+    { "day": 75, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP on Grids (unique paths, min path sum)", "sdTopic": "LLD: Vending Machine", "sdFocus": "LLD Vending Machine; states, inventory, payments.", "problems": [] },
+    { "day": 76, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "Partition DP / MCM", "sdTopic": "LLD: Splitwise", "sdFocus": "LLD Splitwise; expense splitting, balances, settlements.", "problems": [] },
+    { "day": 77, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP on LIS", "sdTopic": "LLD: Movie Ticket Booking", "sdFocus": "LLD Movie ticket booking; seats, concurrency, payments.", "problems": [] },
+    { "day": 78, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP Hard", "sdTopic": "LLD: Library Management", "sdFocus": "LLD Library management; books, members, lending rules.", "problems": [] },
+    { "day": 79, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "Revision", "sdTopic": "LLD: Chess/Tic-Tac-Toe", "sdFocus": "LLD Chess/Tic-Tac-Toe; board, pieces, rules, turns.", "problems": [] },
+    { "day": 80, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "Mixed Practice", "sdTopic": "LLD: Rate Limiter (Code)", "sdFocus": "LLD Rate limiter (code); interfaces, algorithms, thread safety.", "problems": [] },
+    { "day": 81, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "DP Mixed", "sdTopic": "LLD: Logging Framework", "sdFocus": "LLD Logging framework; levels, appenders, async, extensibility.", "problems": [] },
+    { "day": 82, "phase": "Phase 6 — Dynamic Programming + LLD", "dsaTopic": "Week Revision + Mock", "sdTopic": "LLD Revision", "sdFocus": "Revise LLD; a repeatable approach to any 'design classes for X'.", "problems": [] },
+    { "day": 83, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Bit Manipulation", "sdTopic": "Estimation / Back-of-Envelope", "sdFocus": "Estimation: QPS, storage, bandwidth back-of-envelope math.", "problems": [] },
+    { "day": 84, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Math + Number Theory", "sdTopic": "Non-Functional Requirements", "sdFocus": "Non-functional reqs: availability, latency, durability, consistency targets.", "problems": [] },
+    { "day": 85, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Two Pointer / Sliding Window (Hard revision)", "sdTopic": "Trade-offs & Bottlenecks", "sdFocus": "Identify bottlenecks & trade-offs; how to justify design choices.", "problems": [] },
+    { "day": 86, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Trees / Graph (Hard revision)", "sdTopic": "Mock HLD Interview 1", "sdFocus": "Mock HLD interview 1; do a full design out loud, timed.", "problems": [] },
+    { "day": 87, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "DP (Hard revision)", "sdTopic": "Mock HLD Interview 2", "sdFocus": "Mock HLD interview 2; refine structure & communication.", "problems": [] },
+    { "day": 88, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Full Mock Interview 1 (timed)", "sdTopic": "Mock LLD Interview", "sdFocus": "Mock LLD interview; class design under time pressure.", "problems": [] },
+    { "day": 89, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Full Mock Interview 2 (timed)", "sdTopic": "Behavioral + Presenting Designs", "sdFocus": "Behavioral prep + how to present a design crisply in 45 min.", "problems": [] },
+    { "day": 90, "phase": "Phase 7 — Mastery & Mock Interviews", "dsaTopic": "Final Revision + Weak Areas", "sdTopic": "Final Revision + Interview Checklist", "sdFocus": "Final revision + interview-day checklist. You're ready.", "problems": [] }
+  ]
+}
